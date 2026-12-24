@@ -52,7 +52,6 @@ wl-clipboard
 linux-firmware
 linux-zen
 cmake
-meson
 cpio
 xz
 devtools
@@ -68,7 +67,6 @@ ttf-iosevkaterm-nerd
 gnu-free-fonts
 swayidle
 swaylock
-pavucontrol
 valgrind
 fzf
 traceroute
@@ -83,7 +81,6 @@ tcpdump
 pandoc-cli
 stow
 pass-otp
-ninja
 unzip
 bluetui
 tokei
@@ -99,3 +96,4 @@ wf-recorder
 git-lfs
 zram-generator
 amd-ucode
+iwd
