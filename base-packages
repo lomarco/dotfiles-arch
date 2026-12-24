@@ -13,8 +13,6 @@ fasm
 llvm
 clang
 i3status-rust
-wget
-links
 vulkan-radeon
 zsh
 wlsunset
@@ -52,7 +50,6 @@ wl-clipboard
 linux-firmware
 linux-zen
 cmake
-cpio
 xz
 devtools
 nmap
@@ -64,7 +61,7 @@ dosfstools
 arch-audit
 pacman-contrib
 ttf-iosevkaterm-nerd
-gnu-free-fonts
+noto-fonts
 swayidle
 swaylock
 valgrind
@@ -72,14 +69,10 @@ fzf
 traceroute
 xxd
 ripgrep
-zathura
-zathura-pdf-mupdf
-zathura-djvu
 nftables
 yazi
 tcpdump
 pandoc-cli
-stow
 pass-otp
 unzip
 bluetui
