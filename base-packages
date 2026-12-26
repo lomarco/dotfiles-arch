@@ -90,3 +90,5 @@ git-lfs
 zram-generator
 amd-ucode
 iwd
+xdg-desktop-portal
+xdg-desktop-portal-wlr
