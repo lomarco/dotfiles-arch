@@ -28,7 +28,6 @@ bluez-utils
 pipewire
 pipewire-pulse
 pipewire-alsa
-pipewire-jack
 pass
 ncdu
 rsync
