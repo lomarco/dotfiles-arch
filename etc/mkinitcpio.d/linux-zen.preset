@@ -1,9 +1,0 @@
-ALL_config="/etc/mkinitcpio.conf"
-ALL_kver="/boot/vmlinuz-linux-zen"
-
-PRESETS=('default' 'fallback')
-
-default_uki="/efi/EFI/Linux/arch-linux-zen.efi"
-
-fallback_uki="/efi/EFI/Linux/arch-linux-zen-fallback.efi"
-fallback_options="-S autodetect,microcode"
